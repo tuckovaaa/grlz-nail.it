@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vestba od koně</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <h1>Vestba od koně</h1>
+      <p>Vítej u věštby od koně. Zeptej se a kůň ti poví tu věštbu.</p>
+    </section>
+
+    <section class="oracle-card">
+      <div class="horse-card">
+        <button id="horseButton" class="horse-button" type="button" aria-label="Klikni na koně a uslyšíš věštbu">
+          <img src="horse.svg" alt="Kůň" />
+          <span>Klikni na koně</span>
+        </button>
+      </div>
+
+      <form id="prophecyForm">
+        <label for="question">Tvá otázka pro koně</label>
+        <input id="question" name="question" type="text" placeholder="Co chci slyšet od koně..." />
+        <button type="submit">Zeptej se koně</button>
+      </form>
+
+      <div id="result" class="result hidden" aria-live="polite">
+        <h2>Kůň ti povídá:</h2>
+        <p id="prophecyText"></p>
+      </div>
+    </section>
+
+    <section class="hint">
+      <p>Pokud žádnou otázku nezadáš, kůň ti stejně prozradí svůj tajemný výrok.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

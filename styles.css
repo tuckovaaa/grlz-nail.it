@@ -1,0 +1,162 @@
+:root {
+  --bg: #f7f1e9;
+  --card: #ffffff;
+  --text: #2d2a28;
+  --accent: #826046;
+  --accent-soft: #d8c1a1;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, sans-serif;
+  background: radial-gradient(circle at top, #fff6e8 0%, var(--bg) 60%);
+  color: var(--text);
+}
+
+.app-shell {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+}
+
+.hero {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  letter-spacing: -0.03em;
+}
+
+.hero p {
+  max-width: 640px;
+  margin: 18px auto 0;
+  line-height: 1.7;
+  color: #5b524b;
+}
+
+.oracle-card {
+  background: var(--card);
+  border-radius: 32px;
+  box-shadow: 0 24px 60px var(--shadow);
+  padding: 32px;
+  margin-top: 32px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d8ceb9;
+  border-radius: 16px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.horse-card {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.horse-button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  text-align: center;
+}
+
+.horse-button img {
+  display: block;
+  width: min(240px, 100%);
+  max-width: 280px;
+  border-radius: 28px;
+  box-shadow: 0 18px 40px rgba(100, 70, 42, 0.16);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.horse-button span {
+  display: block;
+  margin-top: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.horse-button:hover img,
+.horse-button:focus-visible img {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 24px 48px rgba(100, 70, 42, 0.22);
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--accent), #4a3324);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover,
+button:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(66, 50, 33, 0.2);
+}
+
+.result {
+  margin-top: 24px;
+  padding: 26px;
+  border: 1px dashed #d8ceb9;
+  border-radius: 22px;
+  background: #fffaf3;
+}
+
+.result h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.result p {
+  margin: 0.85rem 0 0;
+  line-height: 1.8;
+}
+
+.hidden {
+  display: none;
+}
+
+.hint {
+  margin-top: 28px;
+  text-align: center;
+  color: #6e6459;
+}
+
+@media (max-width: 520px) {
+  .app-shell {
+    padding: 28px 16px 40px;
+  }
+
+  .oracle-card {
+    padding: 28px 20px;
+  }
+}
